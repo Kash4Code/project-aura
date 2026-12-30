@@ -7,7 +7,9 @@ authors = [
     { name = "Kashinath", email = "rpkashinath@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "edge-tts>=7.4.3",
+]
 
 [project.scripts]
 project-aura = "project_aura:main"
